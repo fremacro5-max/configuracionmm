@@ -1,0 +1,14 @@
+{
+  "oauth": {
+    "provider": "Roblox",
+    "grant_type": "authorization_code",
+    "redirect_uri": "https://tu-app.com/callback",
+    "client_id": "TU_CLIENT_ID",
+    "client_secret_env": "ROBLOX_CLIENT_SECRET"
+  },
+  "token_handling": {
+    "server_side_only": true,
+    "log_tokens": false,
+    "forward_tokens": false
+  }
+}
